@@ -1,0 +1,27 @@
+1807.77, -1570.52, 13.46  /vipshop
+1812.31, -1566.07, 13.47  /carshop
+1829.02, -1587.05, 13.54  /toysshop
+1829.43, -1592.76, 13.54   /planeshop
+1829.51, -1598.89, 13.54   /miscshop
+
+job .
+tham tu 1478.8123,-1755.5397,3285.2859
+nguoi ban vu khi  1366.4325,-1275.2096,13.5469
+Nguoi ban thuoc phien. 2166.3772,-1675.3829,15.0859
+Cong viec ve si. 2226.1716,-1718.1792,13.5165
+tai xe taxi. 1741.6218,-1863.6486,13.5748
+tho sua xe  1930.1753,-1767.7589,13.5469
+buon lau ma tuy 2354.2808,-1169.2959,28.0066
+tho thu cong 2195.8335,-1973.0638,13.5589
+
+
+n{FFFF00}(New){FFFFFF}Nhan Vien Giao Pizza\n{FFFF00}(New){FFFFFF}Tai Xe Trucker\n{FFFF00}(New){FFFFFF}Nguoi Van Chuyen\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Van Chuyen Xang\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tai Xe Container\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Boc Vac\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Cau Ca\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tho Lan\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Miner\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Van Chuyen Bo Kobe\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tai Xe Grab\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Cua Cay\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tho Sua Cot Dien\t{1d65ff}24/24\t{fdee5a}%0.2f\n{b22222}(HOT){FFFFFF}Trom Mo{b22222}[PHAM PHAP]{FFFFFF}\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tham Tu\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Nguoi Ban Vu Khi\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Nguoi Ban Thuoc Phien\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Cong Viec Ve Si\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tai Xe Taxi\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tho Sua Xe\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Nguoi Buon Lau Ma Tuy\t{1d65ff}24/24\t{fdee5a}%0.2f\n{FFFF00}(New){FFFFFF}Tho Thu Cong\t{1d65ff}24/24\t{fdee5a}%0.2f",pizza,trucker,nguoivanchuyen,giaoxang,container,bocvac,cauca,tholan,miner,giaobo,grab,cuacay,thodien,daomo);
+
+{FFFF00}(New){FFFFFF}Nhan Vien Giao Pizza\n{FFFF00}(New){FFFFFF}Tai Xe Trucker\n{FFFF00}(New){FFFFFF}Nguoi Van Chuyen\n{FFFF00}(New){FFFFFF}Van Chuyen Xang\n{FFFF00}(New){FFFFFF}Tai Xe Container\n{FFFF00}(New){FFFFFF}Boc Vac\n{FFFF00}(New){FFFFFF}Cau Ca\n{FFFF00}(New){FFFFFF}Tho Lan\n{FFFF00}(New){FFFFFF}Miner\n{FFFF00}(New){FFFFFF}Van Chuyen Bo Kobe\n{FFFF00}(New){FFFFFF}Tai Xe Grab\n{FFFF00}(New){FFFFFF}Cua Cay\n{FFFF00}(New){FFFFFF}Tho Sua Cot Dien\n{b22222}(HOT){FFFFFF}Trom Mo{b22222}[PHAM PHAP]{FFFFFF}\n{FFFF00}(New){FFFFFF}Tham Tu\n{FFFF00}(New){FFFFFF}Nguoi Ban Vu Khi\n{FFFF00}(New){FFFFFF}Nguoi Ban Thuoc Phien\n{FFFF00}(New){FFFFFF}Cong Viec Ve Si\n{FFFF00}(New){FFFFFF}Tai Xe Taxi\n{FFFF00}(New){FFFFFF}Tho Sua Xe\n{FFFF00}(New){FFFFFF}Nguoi Buon Lau Ma Tuy\n{FFFF00}(New){FFFFFF}Tho Thu Cong
+
+CMD:trogiupcansa(playerid)
+{
+	SendClientMessageEx(playerid, -1, "{9EEB34}=============== TRO GIUP CAN SA ===============");
+	SendClientMessageEx(playerid, -1, "{7CD9B8}/cansa | /xemcansa ");
+	return 1;
+}

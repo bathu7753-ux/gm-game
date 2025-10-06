@@ -1,0 +1,42 @@
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(50633) : ïðåäóïðåæäåíèå 208: ôóíêöèÿ ñ òèïîâûì ðåçóëüòàòîì èñïîëüçóåòñÿ ïåðåä îáúÿâëåíèåì, èíèöèèðîâàíà ïåðåîáðàáîòêà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(14) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYERS"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(14) : îøèáêà 010: íåâåðíàÿ ôóíêöèÿ èëè îáúÿâëåíèå
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1166) : ïðåäóïðåæäåíèå 202: êîëè÷åñòâî àðãóìåíòîâ íå ñîâïàäàåò ñ îáúÿâëåíèåì
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1166) : ïðåäóïðåæäåíèå 213: íåñîâïàäåíèå òèïîâ
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1166) : ïðåäóïðåæäåíèå 219: ïåðåìåííàÿ "drop" óæå îáúÿâëåíà â áîëåå ãëîáàëüíîé çîíå âèäèìîñòè
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1270) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1444) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1460) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1471) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1483) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1494) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1505) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1517) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1631) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1715) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1769) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(1978) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2314) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2584) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "MAX_PLAYER_NAME"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2662) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2824) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2824) : ïðåäóïðåæäåíèå 213: íåñîâïàäåíèå òèïîâ
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2825) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2825) : ïðåäóïðåæäåíèå 213: íåñîâïàäåíèå òèïîâ
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2826) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2826) : ïðåäóïðåæäåíèå 213: íåñîâïàäåíèå òèïîâ
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2828) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2828) : ïðåäóïðåæäåíèå 213: íåñîâïàäåíèå òèïîâ
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2834) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2834) : ïðåäóïðåæäåíèå 213: íåñîâïàäåíèå òèïîâ
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2842) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2851) : îøèáêà 070: ïîääåðæêà ðàöèîíàëüíûõ ÷èñåë íå âêëþ÷åíà
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2900) : îøèáêà 017: íåîáúÿâëåííûé ñèìâîë "WEAPON_BRASSKNUCKLE"
+C:\Users\T14s gen 2\Downloads\File GAME Chính\XGChinhh\gamemodes\includes\NGG.pwn(2910) : îøèáêà 010: íåâåðíàÿ ôóíêöèÿ èëè îáúÿâëåíèå
+
+Êîìïèëÿöèÿ îñòàíîâëåíà.
+
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2016, ITB CompuPhase
+
+
+Îøèáîê:26.
